@@ -1,4 +1,4 @@
-# KameryAPP — V380 Pro MQTT/TRS → przeglądarka / RTSP
+# v380-bridge — V380 Pro MQTT/TRS → przeglądarka / RTSP
 
 Klient Pythona do podglądu kamer **V380 Pro** (w tym **tylko 4G** na koncie share), gdy oficjalna aplikacja jest jedyną „oficjalną” drogą, a klasyczny relay `:8800` nie działa.
 
@@ -52,7 +52,7 @@ Opcjonalnie: VLC / ffplay do RTSP.
 ## Instalacja
 
 ```bash
-cd KameryAPP
+cd v380-bridge
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -184,7 +184,7 @@ python run.py --id YOUR_DEVICE_ID --user admin --password YOUR_CAMERA_PASSWORD \
 ## Struktura
 
 ```
-KameryAPP/
+v380-bridge/
   run.py
   requirements.txt
   scripts/
